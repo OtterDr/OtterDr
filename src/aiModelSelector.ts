@@ -1,4 +1,5 @@
 //taken from gemini when asking to incorporate BYOK options
+//to be parsed through. 
 
 import * as vscode from 'vscode';
 
